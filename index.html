@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+     <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+  .navbar {
+    border-radius: 8px;
+    padding:20px 20px;
+    position:fixed;
+    width: 100%;
+    z-index: 1;
+
+  }
+
+
+</style>
+<body>
+    <!--Nav bar-->
+   
+    <nav class="navbar navbar-expand-lg navbar-light bg-white">
+  <div class="container-fluid">
+    <a class="navbar-brand fs-4 fw-2" href="#home">Flowers</a><!--Hodaa,the more the font size(fs)is bigger the more it smaller-->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav mx-auto gap-5"><!--I use mx auto to put the "a" on the center ,since i cant use CSS-->
+      
+        <li class="nav-item">
+          <a class="nav-link fw-bold" href="#types">Types of flower</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link fw-bold" href="#care">Care</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link fw-bold" href="#fun">Fun facts</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle fw-bold" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Season
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="#">Spring</a></li>
+            <li><a class="dropdown-item" href="#">Summer</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Autumn</a></li>
+          </ul>
+        </li>
+  
+      </ul>
+      </div>
+     
+
+      </form>
+    </div>
+  </div>
+</nav>
+<div class="background">
+</div>
+
+<section id="home">
+<div class="parg">
+  <h1>Flowers</h1>
+  <p>Flowers are one of nature’s most colorful gifts. Each type of flower has its own shape,<br> scent, and meaning. They grow in different seasons and bring beauty to gardens, homes,<br> and even special moments in our lives. On this page, you can explore different kinds of <br>flowers and discover what makes each one unique</p>
+  <div style="display: flex;  justify-content: center;">
+  <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel"style="max-width:850px;width:100%">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+     <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4"></button>
+
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./assets/type-Flower2.webp" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="./assets/type-Flower4.webp" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="./assets/type-Flower2.webp" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="./assets/flower5.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+</div>
+</section>
+
+<section id="types">
+  <div class="parg">
+ <h1>Types of flower</h1>
+ </div>
+ <div style="display: flex;flex-direction:row;padding:100px;gap:45px;flex-wrap: wrap;">
+  <div class="card" style="width: 18rem;">
+  <img src="./assets/aster-flower.webp" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">Asters are star-shaped, daisy-like flowers belonging to the Asteraceae family, which also includes sunflowers and true daisies. They are popular for their vibrant, late-season blooms, which provide crucial nectar for pollinators like bees and butterflies when other flowers are fading. </p>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="./assets/caryophyllus.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">Dianthus caryophyllus, or the carnation/clove pink, is a fragrant, herbaceous perennial known for its fringed, often double flowers in red, pink, white, and yellow, atop stiff stems with narrow, bluish-green leaves; it's a popular cut flower, native to the Mediterranean, thriving in well-drained soil and sun. </p>
+  </div>
+</div>
+
+<div class="card" style="width: 18rem;">
+  <img src="./assets/tulip-red-impression-flo-1.webp" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">Tulips are vibrant, cup-shaped spring flowers from the lily family, known for their wide array of colors (except true blue) and simple elegance, growing from bulbs planted in fall and symbolizing love, renewal, and cheer. They feature a single, showy bloom on a stem with thick, basal leaves, representing popular garden beauty, though they are toxic to pets. </p>
+  </div>
+</div>
+
+<div class="card" style="width: 18rem;">
+  <img src="./assets/alstro.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">Alstroemeria, or Peruvian Lily, is a vibrant, herbaceous perennial known for its lily-like, trumpet-shaped flowers that come in many colors (pinks, yellows, reds, purples) often with speckles or stripes, blooming on leafy stems from spring to autumn. These South American natives are popular as long-lasting cut flowers and garden plants, valued for their exotic look, hardiness, and ability to attract pollinators, with a fleshy root system that allows them to die back in winter and regrow. </p>
+  </div>
+</div>
+
+<div class="card" style="width: 18rem;">
+  <img src="./assets/daffodil 1.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">he daffodil, formally known as Narcissus, is a hardy, bulb-forming perennial cherished as an iconic herald of spring. Known for its vibrant and cheerful appearance, it typically features a unique, trumpet-shaped central cup (corona) surrounded by six petals (tepals).</p>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="./assets/hydrangea.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">Hydrangeas are popular, showy flowering shrubs known for large, globe-like or flat-topped clusters of blooms in white, pink, blue, purple, or green, with color often changing based on soil acidity. These versatile, deciduous plants grow in various forms (shrubs, vines) and are prized for garden accents, borders, or foundation plantings, blooming in summer with large, long-lasting flowers that can symbolize love and emotion. </p>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="./assets/dahlia-blue-bell-flo-1_grande.webp" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">Dahlias are vibrant, tuberous perennials from Mexico, celebrated for their incredible variety of bold, late-summer to autumn flowers in nearly every color and shape, from simple daisies to intricate pom-poms. They grow from underground tubers, need frost protection in winter (often lifted or mulched), and are popular for showy displays, borders, and cut flowers, offering rich foliage and striking blooms until the first frost. </p>
+  </div>
+</div>
+
+<div class="card" style="width: 18rem;">
+  <img src="./assets/nurserylive-g-plants-shevanti-chrysanthemum-white-plant_f8133a3c-43a6-4745-a22f-cd42e7e7a147-317250.webp" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">Chrysanthemums (mums) are popular, vibrant flowers in the daisy family, known for their numerous petals forming globe-like or daisy-like heads, blooming in rich autumn colors like yellow, pink, purple, and white on strong stems. Meaning "golden flower," they're valued as long-lasting cut flowers, pot plants, and even for air purification, with diverse shapes from pom-poms to spiders, making them a key fall decorative flower. </p>
+  </div>
+</div>
+ <div class="card" style="width: 18rem;">
+  <img src="./assets/daisy1.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">A daisy is a cheerful, composite flower (like the common Bellis perennis) known for its white "petals" (ray florets) surrounding a bright yellow center (disc florets), symbolizing innocence and new beginnings, with its name meaning "day's eye" because it opens with the sun. Daisies are adaptable, growing in lawns and gardens as resilient, simple wildflowers or cultivated varieties, belonging to the large Asteraceae family. </p>
+  </div>
+</div>
+
+<div class="card" style="width: 18rem;">
+  <img src="./assets/agapanthus-african-blue-600x600-63ef9734a9f9c_s.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">Agapanthus, or African Lily, is a popular perennial from South Africa known for its striking summer blooms, featuring large, rounded clusters (umbels) of blue, purple, or white trumpet-shaped flowers atop tall stalks rising from a base of strap-like, arching leaves. These tough, fleshy-rooted plants thrive in sun, are drought-tolerant, and offer attractive foliage year-round (for evergreen types), making them great for borders, containers, and poolside plantings. </p>
+  </div>
+</div>
+
+<div class="card" style="width: 18rem;">
+  <img src="./assets/Sunflower-Seeds.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">Sunflowers (Helianthus annuus) are iconic tall, hairy-stemmed annuals known for their large, daisy-like flower heads that follow the sun, composed of bright yellow "petals" (ray florets) and a central disk of tiny flowers that produce edible seeds for oil and snacks, used ornamentally, for animal feed, and even to clean up contaminated soil.</p>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="./assets/rosee.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">A rose is a woody, thorny flowering shrub or vine from the genus Rosa, known for its beautiful, often fragrant blooms in various colors (red, pink, yellow, white) and forms, symbolizing love, beauty, and secrecy, with edible berry-like fruits (hips) and significant cultural history, grown for centuries for perfume, medicine, and decoration. </p>
+  </div>
+</div>
+</section>
+
+
+<section id="care">
+    <div class="parg">
+      <h2>Flowers Care Tips⭐</h2>
+    </div>
+    <div style="display: flex;flex-direction: column;justify-content: center;align-items: center;gap:50px">
+  <div class="card mb-3" style="max-width:800px;width:100%">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="./assets/takecare-water.jpg" class="img-fluid rounded-start" alt="...">
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h5 class="card-title">Watering</h5>
+        <p class="card-text">Most flowers need regular watering, but avoid overwatering.
+Check the soil before watering.</p>
+    
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card mb-3" style="max-width:800px;width:100%;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="./assets/sunlight.jpg" class="img-fluid rounded-start" alt="...">
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h5 class="card-title">SunLight</h5>
+        <p class="card-text">Flowers need sunlight to grow.Some like full sun ,others prefer partial shade.</p>
+    
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="card mb-3" style="max-width:800px;width:100%">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="./assets/soil.webp" class="img-fluid rounded-start" alt="...">
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h5 class="card-title">Soil</h5>
+        <p class="card-text">Use well-draining soil.Some flowers prefer sandy soil,others like more ferile solid.</p>
+    
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="card mb-3" style="max-width:800px;width: 800px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="./assets/pruning.jpg" class="img-fluid rounded-start" alt="...">
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h5 class="card-title">Pruning</h5>
+        <p class="card-text">Remove dead leaves and flowers regularly to help new growth and keep plants healthy</p>
+ 
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="fun">
+  <div class="parg">
+    <h2>Fun Facts about FLower🌼</h2>
+  </div>
+
+  <div class="style">
+
+  <div class="row row-cols-1 row-cols-md-2 g-5">
+  <div class="col">
+    <div class="card">
+      <img src="./assets/sunflowers-fieldfact.webp" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">
+Sunflowers🌻</h5>
+        <p class="card-text">Sunflowers follow the sun during the
+           day.
+
+
+        </p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./assets/purple-tulips-blooming.png" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Tulips🌷</h5>
+        <p class="card-text">Tulips were once more valuable than gold in the past.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./assets/roseee.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Roses🌹</h5>
+        <p class="card-text">Roses have been symbols of love for Thousands of years .</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./assets/queen.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Queen of the nigh🌼</h5>
+        <p class="card-text">Queen of the Night blooms for just one night each year.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+</div>
+</section>
+
+ <footer class="footer">
+    <p class="footertext">&copy;2025 Hoda Nshawy | All rights reserved</p>
+  </footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: rgba(255, 128, 192, 0.222);
+}
+.background{
+    background-image:url("./assets/bright-tulip-flowers-pink-table_23-2148080532.avif");
+    width: 100%;
+    height: 700px;
+    background-size: cover;
+}
+
+#home{
+    padding-top: 100px;
+}
+
+.parg{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    flex-direction: column;
+     line-height:35px;
+     font-weight: 400;
+}
+
+#types{
+    padding-top:100px;
+}
+
+#care h2{
+    padding-bottom: 100px;
+ 
+}
+
+#fun{
+    padding-top:90px;
+}
+#fun h2{
+    padding-bottom: 100px;
+}
+
+.card-text{
+
+    font-weight: 600;
+    line-height:20px;
+}
+
+.style{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 900px;
+    width: 900px;
+    flex-wrap: wrap;
+    margin: 0 auto;
+ 
+}
+
+.style .col{
+    margin-bottom: 1rem;
+}
+
+.footer{
+    background: linear-gradient(to right ,#eb9fbf,#f3dce4,#eb9fbf);
+    text-align: center;
+    margin-top:150px;
+    padding: 15px 0;
+}
+.footer p{
+    font-family: 'Poppins',sans-serif;
+    font-size: 19px;
+font-weight: 600;
+}
